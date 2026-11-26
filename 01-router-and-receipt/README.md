@@ -47,3 +47,7 @@ send data directly to Make and skip those checks.
 Next improvement: add a filter in the Make scenario that rejects messages
 with an empty email or a missing formType.
 
+## Screenshots
+![Make scenario](ai%20-floe.PNG)
+![Sheet with a test row](ai-automation%20-sheet.PNG)
+
